@@ -23,4 +23,4 @@ Welcome to the user-agent-switcher-script wiki!
 # Create a incognito window shortcut for Chrome browser 
 1. Create a chrome shortcut to the desktop.
 1. Right click on the shortcut then select properties item.
-1. In the target input box append string "C:\Program Files\Google\Chrome\Application\chrome.exe"  **  -incognito**. Then click ok button to apply it.
+1. In the target input box append string "C:\Program Files\Google\Chrome\Application\chrome.exe"  **-incognito**. Then click ok button to apply it.
