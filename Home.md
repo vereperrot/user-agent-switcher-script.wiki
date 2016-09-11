@@ -19,3 +19,8 @@ Welcome to the user-agent-switcher-script wiki!
 1. In the profile directory create a file name as **user.js**.
 1. Edit **user.js** file. Add string *user_pref("USER_AGNET_STRING");*
 1. The user agent string will change after you restart the firefox browser.
+
+# Create a incognito window shortcut for Chrome browser 
+1. Create a chrome shortcut to the desktop.
+1. Right click on the shortcut then select properties item.
+1. In the target input box append string "C:\Program Files\Google\Chrome\Application\chrome.exe"  **  -incognito**. Then click ok button to apply it.
