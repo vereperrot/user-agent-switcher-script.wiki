@@ -1,6 +1,5 @@
 Welcome to the user-agent-switcher-script wiki!:fireworks:
 
-
 # Custom your user agent
 * Just open and edit the *useragentstring.txt* text file.
 * *useragentstring.txt* supports the IE, Chrome, Safari, Opera, Firefox newest version browsers.
